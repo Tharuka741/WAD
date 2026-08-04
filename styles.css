@@ -393,6 +393,10 @@ body {
     min-height: 100svh;
   }
 
+  .hero__image {
+    object-position: 78% center;
+  }
+
   .hero__content {
     min-height: 100svh;
     padding: 6vh 8vw 6vh;
