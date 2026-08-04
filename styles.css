@@ -419,6 +419,15 @@ body {
     gap: 10px;
   }
 
+  .hero__title.names {
+    white-space: nowrap;
+    font-size: 10vw;
+  }
+
+  .hero__subtitle {
+    margin-top: 18px;
+  }
+
   .hero .eyebrow {
     color: var(--black);
   }
@@ -460,10 +469,6 @@ body {
 }
 
 @media (max-width: 420px) {
-  .hero__title.names {
-    font-size: 3rem;
-  }
-
   .countdown {
     gap: 10px;
   }
