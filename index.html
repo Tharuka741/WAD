@@ -15,42 +15,35 @@
 <body>
 
   <nav class="navbar">
-    <span class="navbar__names">Wazeefa &amp; Damiru</span>
     <div class="navbar__links">
       <a href="#invite" class="navbar__link">Info<span class="navbar__link-underline"></span></a>
     </div>
   </nav>
 
   <section class="hero">
-    <img class="hero__image" src="assets/hero.jpg" alt="Wazeefa and Damiru embracing on the beach at sunset" />
+    <img class="hero__image" src="assets/hero.jpg" alt="Wazeefa and Damiru sitting together on the rocks by the ocean" />
     <div class="hero__scrim"></div>
     <div class="hero__content">
-      <p class="eyebrow">We're getting married</p>
-      <hr class="rule" />
-      <h1 class="names">Wazeefa<br />&amp; Damiru</h1>
-      <p class="date-big">24.12.26</p>
-      <p class="sub">Thursday &middot; Colombo, Sri Lanka</p>
+      <div class="hero__title-block">
+        <h1 class="names hero__title">Wazeefa &amp; Damiru</h1>
+        <p class="eyebrow hero__subtitle">Are Getting Married</p>
+      </div>
+      <div class="hero__meta">
+        <span class="hero__meta-item">December 24, 2026</span>
+        <span class="hero__meta-item">Colombo, Sri Lanka</span>
+      </div>
     </div>
   </section>
 
   <section class="invite" id="invite">
     <div class="monogram" aria-hidden="true">
-      <svg viewBox="0 0 120 120" width="112" height="112">
-        <circle cx="60" cy="60" r="58" fill="none" stroke="#111111" stroke-width="1" />
-        <text x="60" y="71" text-anchor="middle" class="monogram__text">W &amp; D</text>
-      </svg>
+      <span class="monogram__letter">W</span>
+      <span class="monogram__divider"></span>
+      <span class="monogram__letter">D</span>
     </div>
 
     <p class="eyebrow">Formal Invitation to Follow</p>
     <hr class="rule" />
-    <h2 class="invite__venue">Cinnamon Lakeside Colombo</h2>
-    <p class="invite__date">Thursday, December 24, 2026</p>
-
-    <p class="invite__note">
-      A formal invitation with the full schedule, travel details and RSVP will
-      follow closer to the date. For now, mark your calendars — we can't wait
-      to celebrate with you.
-    </p>
 
     <div class="countdown" role="timer" aria-label="Time remaining until the wedding">
       <div class="countdown__item">
@@ -73,8 +66,15 @@
         <span class="countdown__label">Seconds</span>
       </div>
     </div>
+
+    <p class="invite__note">
+      A formal invitation with the full schedule, travel details and RSVP will
+      follow closer to the date. For now, mark your calendars — we can't wait
+      to celebrate with you.
+    </p>
   </section>
 
+  <!--  
   <section class="gallery" aria-label="Photo gallery">
     <div class="gallery__track">
       <div class="gallery__item">
@@ -149,6 +149,7 @@
     </p>
     <p class="footer__signature">W &amp; D &middot; 24.12.26</p>
   </section>
+  -->
 
   <script>
     (function () {
