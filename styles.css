@@ -404,6 +404,10 @@ body {
     align-items: center;
   }
 
+  .hero .eyebrow {
+    color: var(--black);
+  }
+
   .rule {
     margin: 20px auto 24px;
   }
