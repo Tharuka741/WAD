@@ -137,7 +137,7 @@ body {
 }
 
 .eyebrow.hero__subtitle {
-  margin-top: -1px;
+  margin-top: -6px;
   margin-bottom: 0;
   font-size: clamp(1.2rem, 2vw, 2.5rem);
   letter-spacing: 0.2em;
@@ -190,7 +190,7 @@ body {
 .hero__title.names {
   font-family: "American Oak Script", cursive;
   font-size: clamp(2.6rem, 5.6vw, 4.6rem);
-  line-height: 1.5;
+  line-height: 1.15;
   letter-spacing: 0;
   text-transform: none;
 }
@@ -398,7 +398,7 @@ body {
   }
 
   .eyebrow.hero__subtitle {
-    margin-top: 18px;
+    margin-top: 4px;
     font-size: 4.6vw;
     letter-spacing: 0.14em;
     white-space: nowrap;
